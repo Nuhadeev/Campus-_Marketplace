@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Market - a student marketplace for used books, gadgets and more.">
+  <title>Register | Campus Market</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/validation.js"></script>
+  <script src="assets/js/script.js"></script>
+</head>
+<body onload="initRegister()">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Campus Market home"><span aria-hidden="true">🛍️</span> Campus Market</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">☰</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list"><li><a href="login.html">Login</a></li><li><a href="register.html" class="active" aria-current="page">Register</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <section class="panel" aria-labelledby="reg-title">
+      <h1 id="reg-title">Create an account</h1>
+      <p class="muted">New accounts are buyers. After logging in you can ask the administrator to make you a seller.</p>
+      <p id="form-status" class="status" role="status" aria-live="polite"></p>
+      <form id="register-form" onsubmit="return handleRegister(this)" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" required autocomplete="name">
+          <span class="error" id="name-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="email">University email</label>
+          <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@campus.edu">
+          <span class="error" id="email-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" required placeholder="05XXXXXXXX" autocomplete="tel">
+          <small class="hint">Saudi mobile number, e.g. 0551234567</small><span class="error" id="phone-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required data-password autocomplete="new-password">
+          <small class="hint">At least 8 characters with a letter and a number</small><span class="error" id="password-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="confirm">Confirm password</label>
+          <input id="confirm" name="confirm" type="password" required autocomplete="new-password">
+          <span class="error" id="confirm-error" role="alert"></span>
+        </div>
+        <button type="submit" class="btn btn-block">Register</button>
+      </form>
+      <p class="center">Already registered? <a href="login.html">Login</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Campus Market &mdash; CS381 Project &middot; Abrar Khaled, Layl Alshehri, Nuha Abdullah</p>
+    </div>
+  </footer>
+</body>
+</html>

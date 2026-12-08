@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Market - a student marketplace for used books, gadgets and more.">
+  <title>Add Listing | Campus Market</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/validation.js"></script>
+  <script src="assets/js/script.js"></script>
+</head>
+<body onload="initAddListing()">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Campus Market home"><span aria-hidden="true">🛍️</span> Campus Market</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">☰</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list"><li><a href="index.html">Home</a></li><li data-role="buyer" hidden><a href="seller_request.html">Become a Seller</a></li><li data-role="seller" hidden><a href="add_listing.html" class="active" aria-current="page">Add Ad</a></li><li data-role="admin" hidden><a href="admin_dashboard.html">Dashboard</a></li><li><a href="login.html" onclick="logout()">Exit</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow wide">
+    <section class="panel" aria-labelledby="add-title">
+      <h1 id="add-title">Add New Ad</h1>
+      <p id="form-status" class="status" role="status" aria-live="polite"></p>
+      <form id="listing-form" onsubmit="return handleListing(this)" novalidate>
+        <div class="field">
+          <label for="title">Item title</label>
+          <input id="title" name="title" type="text" required maxlength="60">
+          <span class="error" id="title-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category" name="category" required><option value="">Select...</option></select>
+          <span class="error" id="category-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="condition">Condition</label>
+          <select id="condition" name="condition" required><option value="">Select...</option><option value="new">New</option><option value="used">Used</option></select>
+          <span class="error" id="condition-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="price">Price (SAR)</label>
+          <input id="price" name="price" type="number" required min="1" step="1" inputmode="numeric">
+          <span class="error" id="price-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="description">Description</label>
+          <textarea id="description" name="description" rows="4" required maxlength="500"></textarea>
+          <span class="error" id="description-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="image">Item image (optional)</label>
+          <input id="image" name="image" type="file" accept="image/*">
+          <img id="image-preview" class="preview" alt="Selected image preview" hidden>
+        </div>
+        <button type="submit" class="btn btn-block" id="submit-btn">Submit Listing</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Campus Market &mdash; CS381 Project &middot; Abrar Khaled, Layl Alshehri, Nuha Abdullah</p>
+    </div>
+  </footer>
+</body>
+</html>

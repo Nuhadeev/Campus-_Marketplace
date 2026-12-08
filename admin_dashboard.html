@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Market - a student marketplace for used books, gadgets and more.">
+  <title>Admin Dashboard | Campus Market</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/validation.js"></script>
+  <script src="assets/js/script.js"></script>
+</head>
+<body onload="initAdmin()">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Campus Market home"><span aria-hidden="true">🛍️</span> Campus Market</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">☰</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list"><li><a href="index.html">Home</a></li><li data-role="buyer" hidden><a href="seller_request.html">Become a Seller</a></li><li data-role="seller" hidden><a href="add_listing.html">Add Ad</a></li><li data-role="admin" hidden><a href="admin_dashboard.html" class="active" aria-current="page">Dashboard</a></li><li><a href="login.html" onclick="logout()">Exit</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Admin Dashboard</h1>
+    <section aria-label="Statistics" class="stats">
+      <div class="stat"><span id="stat-users" class="stat-num">0</span><span>Users</span></div>
+      <div class="stat"><span id="stat-ads" class="stat-num">0</span><span>Ads</span></div>
+      <div class="stat"><span id="stat-sold" class="stat-num">0</span><span>Sold</span></div>
+      <div class="stat"><span id="stat-requests" class="stat-num">0</span><span>Pending requests</span></div>
+    </section>
+    <p id="form-status" class="status" role="status" aria-live="polite"></p>
+
+    <section aria-labelledby="req-title">
+      <h2 id="req-title" class="section-title">Seller requests</h2>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">Requests to become a seller</caption>
+          <thead><tr><th scope="col">Name</th><th scope="col">Wants to sell</th><th scope="col">Date</th><th scope="col">Status</th><th scope="col">Actions</th></tr></thead>
+          <tbody id="request-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="ads-title">
+      <h2 id="ads-title" class="section-title">Latest ads</h2>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">All listings</caption>
+          <thead><tr><th scope="col">Title</th><th scope="col">Seller</th><th scope="col">Price</th><th scope="col">Status</th><th scope="col">Actions</th></tr></thead>
+          <tbody id="ad-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="users-title">
+      <h2 id="users-title" class="section-title">Users</h2>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">Registered users</caption>
+          <thead><tr><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Role</th><th scope="col">Status</th><th scope="col">Actions</th></tr></thead>
+          <tbody id="user-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Campus Market &mdash; CS381 Project &middot; Abrar Khaled, Layl Alshehri, Nuha Abdullah</p>
+    </div>
+  </footer>
+</body>
+</html>

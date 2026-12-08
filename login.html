@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Market - a student marketplace for used books, gadgets and more.">
+  <title>Login | Campus Market</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/validation.js"></script>
+  <script src="assets/js/script.js"></script>
+</head>
+<body onload="initLogin()">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Campus Market home"><span aria-hidden="true">🛍️</span> Campus Market</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">☰</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list"><li><a href="login.html" class="active" aria-current="page">Login</a></li><li><a href="register.html">Register</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <section class="panel" aria-labelledby="login-title">
+      <h1 id="login-title">Login</h1>
+      <p class="muted">Welcome back! Log in to browse and manage listings.</p>
+      <p id="form-status" class="status" role="status" aria-live="polite"></p>
+      <form id="login-form" onsubmit="return handleLogin(this)" novalidate>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required autocomplete="email" placeholder="student@campus.edu">
+          <span class="error" id="email-error" role="alert"></span>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required autocomplete="current-password">
+          <span class="error" id="password-error" role="alert"></span>
+        </div>
+        <button type="submit" class="btn btn-block">Login</button>
+      </form>
+      <p class="center">No account? <a href="register.html">Register</a></p>
+      <aside class="demo-box" aria-label="Demo accounts">
+        <strong>Demo accounts (MySQL Seed)</strong>
+        <p>Buyer: student@campus.edu / Student123<br>Seller: seller@campus.edu / Seller123<br>Admin: admin@campus.edu / Admin1234</p>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Campus Market &mdash; CS381 Project &middot; Abrar Khaled, Layl Alshehri, Nuha Abdullah</p>
+    </div>
+  </footer>
+</body>
+</html>

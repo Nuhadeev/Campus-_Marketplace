@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Market - a student marketplace for used books, gadgets and more.">
+  <title>Listing Details | Campus Market</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/validation.js"></script>
+  <script src="assets/js/script.js"></script>
+</head>
+<body onload="initDetails()">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Campus Market home"><span aria-hidden="true">🛍️</span> Campus Market</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">☰</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list"><li><a href="index.html" class="active" aria-current="page">Home</a></li><li data-role="buyer" hidden><a href="seller_request.html">Become a Seller</a></li><li data-role="seller" hidden><a href="add_listing.html">Add Ad</a></li><li data-role="admin" hidden><a href="admin_dashboard.html">Dashboard</a></li><li><a href="login.html" onclick="logout()">Exit</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p><a href="index.html">&larr; Back to listings</a></p>
+    <article id="item-detail" class="detail" aria-live="polite">
+      <p class="muted">Loading...</p>
+    </article>
+
+    <section id="contact-panel" class="panel" aria-labelledby="contact-title" hidden>
+      <h2 id="contact-title">Contact seller</h2>
+      <p class="muted">Call or email the seller to arrange the purchase.</p>
+      <ul id="seller-info" class="info-list"></ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Campus Market &mdash; CS381 Project &middot; Abrar Khaled, Layl Alshehri, Nuha Abdullah</p>
+    </div>
+  </footer>
+</body>
+</html>
