@@ -49,11 +49,11 @@ CREATE TABLE seller_requests (
 );
 
 INSERT INTO categories (category_id, name, icon) VALUES
-(1, 'Books', '📚'),
-(2, 'Gadgets', '🎧'),
-(3, 'Furniture', '🪑'),
-(4, 'Clothing', '👕'),
-(5, 'Other', '📦');
+(1, 'Books'),
+(2, 'Gadgets'),
+(3, 'Furniture'),
+(4, 'Clothing'),
+(5, 'Other');
 
 INSERT INTO users (user_id, full_name, email, phone, password, role, status) VALUES
 (1, 'Admin', 'admin@campus.edu', '0500000000', 'Admin1234', 'admin', 'active'),
